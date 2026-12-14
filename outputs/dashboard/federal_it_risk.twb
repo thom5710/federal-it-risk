@@ -52,7 +52,7 @@
     <rows>[federated.fitr01].[avg:cost_overrun_10:qk]</rows>
     <cols>[federated.fitr01].[none:cio_rating_at_start:nk]</cols>
    </table>
-   <simple-id uuid='{26B0C2D5-0375-446E-A6F0-1EEB45B03658}' />
+
   </worksheet>
   <worksheet name='Cost overrun rate by agency'>
    <layout-options><title><formatted-text><run>Cost overrun rate by agency</run></formatted-text></title></layout-options>
@@ -70,7 +70,7 @@
     <rows>[federated.fitr01].[none:agency_name:nk]</rows>
     <cols>[federated.fitr01].[avg:cost_overrun_10:qk]</cols>
    </table>
-   <simple-id uuid='{3A0DB9B7-5BE4-4F8C-82FE-35F6E2357AF3}' />
+
   </worksheet>
   <worksheet name='Projects reporting exactly 0% schedule variance'>
    <layout-options><title><formatted-text><run>Projects reporting exactly 0% schedule variance</run></formatted-text></title></layout-options>
@@ -88,7 +88,7 @@
     <rows>[federated.fitr01].[avg:schedule_variance_exactly_zero:qk]</rows>
     <cols>[federated.fitr01].[none:end_year:nk]</cols>
    </table>
-   <simple-id uuid='{0E33C71D-0F58-4235-B37F-EF49F6D28291}' />
+
   </worksheet>
   </worksheets>
   <dashboards>
@@ -103,13 +103,12 @@
           <zone h='46000' id='5' name='Projects reporting exactly 0% schedule variance' w='50000' x='0' y='54000' />
         </zone>
       </zones>
-      <simple-id uuid='{8E01A5AB-AA52-43D4-B7CD-4FF505322A4B}' />
+
     </dashboard>
   </dashboards>
   <windows>
-    <window class='worksheet' name='Cost overrun rate by CIO rating at start'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards><simple-id uuid='{34DF5BD9-694C-453A-9FBC-A332CBF3A034}' /></window>
-    <window class='worksheet' name='Cost overrun rate by agency'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards><simple-id uuid='{A1BE5887-AAD6-4A39-BA38-EF3081102BEF}' /></window>
-    <window class='worksheet' name='Projects reporting exactly 0% schedule variance'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards><simple-id uuid='{DF36D99C-86BD-4960-A5AA-868736F3CCFD}' /></window>
-    <window class='dashboard' maximized='true' name='Federal IT risk ratings'><viewpoints /><active id='-1' /><simple-id uuid='{56A28F18-B7F5-46A6-AF7F-8B9DB679127B}' /></window>
+    <window class='worksheet' name='Cost overrun rate by CIO rating at start'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window>
+    <window class='worksheet' name='Cost overrun rate by agency'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window>
+    <window class='worksheet' name='Projects reporting exactly 0% schedule variance'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window>
   </windows>
 </workbook>
