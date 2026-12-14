@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version='18.1' source-build='2024.1.0' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <preferences />
+  <datasources>
+    <datasource caption='tableau_projects' inline='true' name='federated.fitr01' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='tableau_projects' name='textscan.fitr01'>
+            <connection class='textscan' directory='/Users/percythomas/MS MIS/Portfolio/federal-it-risk/outputs' filename='tableau_projects.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.fitr01' name='tableau_projects.csv' table='[tableau_projects#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='project_id' ordinal='0' />
+            <column datatype='string' name='project_name' ordinal='1' />
+            <column datatype='string' name='agency_name' ordinal='2' />
+            <column datatype='string' name='bureau_name' ordinal='3' />
+            <column datatype='string' name='investment_title' ordinal='4' />
+            <column datatype='date' name='actual_start_date' ordinal='5' />
+            <column datatype='date' name='actual_end_date' ordinal='6' />
+            <column datatype='integer' name='end_year' ordinal='7' />
+            <column datatype='real' name='planned_cost_m' ordinal='8' />
+            <column datatype='real' name='actual_cost_m' ordinal='9' />
+            <column datatype='integer' name='cio_score_at_start' ordinal='10' />
+            <column datatype='string' name='cio_rating_at_start' ordinal='11' />
+            <column datatype='string' name='risk_band_at_start' ordinal='12' />
+            <column datatype='integer' name='rating_age_days_at_start' ordinal='13' />
+            <column datatype='real' name='cost_variance_pct' ordinal='14' />
+            <column datatype='real' name='schedule_variance_pct' ordinal='15' />
+            <column datatype='integer' name='cost_overrun_10' ordinal='16' />
+            <column datatype='integer' name='schedule_slip_10' ordinal='17' />
+            <column datatype='integer' name='schedule_variance_exactly_zero' ordinal='18' />
+          </columns>
+        </relation>
+      </connection>
+    </datasource>
+  </datasources>
+  <worksheets>
+  <worksheet name='Cost overrun rate by CIO rating at start'>
+   <layout-options><title><formatted-text><run>Cost overrun rate by CIO rating at start</run></formatted-text></title></layout-options>
+   <table>
+    <view>
+     <datasources><datasource caption='tableau_projects' name='federated.fitr01' /></datasources>
+     <datasource-dependencies datasource='federated.fitr01'>
+<column datatype='string' name='[cio_rating_at_start]' role='dimension' type='nominal' /><column-instance column='[cio_rating_at_start]' derivation='None' name='[none:cio_rating_at_start:nk]' pivot='key' type='nominal' />
+<column datatype='integer' name='[cost_overrun_10]' role='measure' type='quantitative' /><column-instance column='[cost_overrun_10]' derivation='Avg' name='[avg:cost_overrun_10:qk]' pivot='key' type='quantitative' />
+     </datasource-dependencies>
+     <aggregation value='true' />
+    </view>
+    <style />
+    <panes><pane selection-relaxation-option='selection-relaxation-allow'><view><breakdown value='auto' /></view><mark class='Bar' /><encodings><text column='[federated.fitr01].[avg:cost_overrun_10:qk]' /></encodings></pane></panes>
+    <rows>[federated.fitr01].[avg:cost_overrun_10:qk]</rows>
+    <cols>[federated.fitr01].[none:cio_rating_at_start:nk]</cols>
+   </table>
+  </worksheet>
+  <worksheet name='Cost overrun rate by agency'>
+   <layout-options><title><formatted-text><run>Cost overrun rate by agency</run></formatted-text></title></layout-options>
+   <table>
+    <view>
+     <datasources><datasource caption='tableau_projects' name='federated.fitr01' /></datasources>
+     <datasource-dependencies datasource='federated.fitr01'>
+<column datatype='string' name='[agency_name]' role='dimension' type='nominal' /><column-instance column='[agency_name]' derivation='None' name='[none:agency_name:nk]' pivot='key' type='nominal' />
+<column datatype='integer' name='[cost_overrun_10]' role='measure' type='quantitative' /><column-instance column='[cost_overrun_10]' derivation='Avg' name='[avg:cost_overrun_10:qk]' pivot='key' type='quantitative' />
+     </datasource-dependencies>
+     <aggregation value='true' />
+    </view>
+    <style />
+    <panes><pane selection-relaxation-option='selection-relaxation-allow'><view><breakdown value='auto' /></view><mark class='Bar' /></pane></panes>
+    <rows>[federated.fitr01].[none:agency_name:nk]</rows>
+    <cols>[federated.fitr01].[avg:cost_overrun_10:qk]</cols>
+   </table>
+  </worksheet>
+  <worksheet name='Projects reporting exactly 0% schedule variance'>
+   <layout-options><title><formatted-text><run>Projects reporting exactly 0% schedule variance</run></formatted-text></title></layout-options>
+   <table>
+    <view>
+     <datasources><datasource caption='tableau_projects' name='federated.fitr01' /></datasources>
+     <datasource-dependencies datasource='federated.fitr01'>
+<column datatype='integer' name='[end_year]' role='dimension' type='nominal' /><column-instance column='[end_year]' derivation='None' name='[none:end_year:nk]' pivot='key' type='nominal' />
+<column datatype='integer' name='[schedule_variance_exactly_zero]' role='measure' type='quantitative' /><column-instance column='[schedule_variance_exactly_zero]' derivation='Avg' name='[avg:schedule_variance_exactly_zero:qk]' pivot='key' type='quantitative' />
+     </datasource-dependencies>
+     <aggregation value='true' />
+    </view>
+    <style />
+    <panes><pane selection-relaxation-option='selection-relaxation-allow'><view><breakdown value='auto' /></view><mark class='Line' /></pane></panes>
+    <rows>[federated.fitr01].[avg:schedule_variance_exactly_zero:qk]</rows>
+    <cols>[federated.fitr01].[none:end_year:nk]</cols>
+   </table>
+  </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Federal IT risk ratings'>
+      <style />
+      <size maxheight='900' maxwidth='1400' minheight='900' minwidth='1400' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='8000' id='2' type-v2='text' w='100000' x='0' y='0'><formatted-text><run fontsize='18'>Do federal CIO risk ratings predict IT project overruns?</run></formatted-text></zone>
+          <zone h='46000' id='3' name='Cost overrun rate by CIO rating at start' w='50000' x='0' y='8000' />
+          <zone h='92000' id='4' name='Cost overrun rate by agency' w='50000' x='50000' y='8000' />
+          <zone h='46000' id='5' name='Projects reporting exactly 0% schedule variance' w='50000' x='0' y='54000' />
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+  <windows>
+    <window class='worksheet' name='Cost overrun rate by CIO rating at start'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window>
+    <window class='worksheet' name='Cost overrun rate by agency'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window>
+    <window class='worksheet' name='Projects reporting exactly 0% schedule variance'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window>
+    <window class='dashboard' maximized='true' name='Federal IT risk ratings'><viewpoints /><active id='-1' /></window>
+  </windows>
+</workbook>
