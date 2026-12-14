@@ -1,0 +1,54 @@
+agency,investment_title,cio_rating_apr2025,gao_assessment,cio,gao,gao_saw,uii
+Department of Agriculture,"Commercial Loans, Grants and Guarantees",Medium,Medium,3,3,same,005-000003415
+Department of Agriculture,Geospatial Services,Moderately low,Moderately low,4,4,same,005-000003546
+Department of Agriculture,Natural Resources and Management Information,Moderately low,Moderately low,4,4,same,005-000003553
+Department of Agriculture,Conservation Field Delivery Programs,Moderately low,Moderately low,4,4,same,005-000003554
+Department of Agriculture,Farm Programs,Moderately low,Moderately low,4,4,same,005-000003272
+Department of Commerce,Census Data Ingest and Collection for the Enterprise,Medium,Medium,3,3,same,006-000000135
+Department of Commerce,2030 Decennial Census,Medium,Medium,3,3,same,006-000404100
+Department of Commerce,Patents Product Line,Medium,Medium,3,3,same,006-000805500
+Department of Commerce,Trademarks Product Line,Moderately low,Medium,4,3,more risk,006-000805600
+Department of Commerce,Enterprise Business Product Line,Medium,Medium,3,3,same,006-000805700
+Department of Defense,Air Force Integrated Personnel and Pay System,Medium,Medium,3,3,same,007-000003947
+Department of Defense,Navy Electronic Procurement System,Medium,Medium,3,3,same,007-000005841
+Department of Defense,Integrated Personnel and Pay System – Army Increment 2,Moderately low,Moderately high,4,2,more risk,007-000007173
+Department of Defense,Joint Operational Medicine Information Systems,Medium,Medium,3,3,same,007-000100540
+Department of Defense,Advancing Analytics,Medium,Medium,3,3,same,007-000101099
+Department of Defense,Navy Personnel and Pay,Medium,Medium,3,3,same,007-000103389
+Department of Defense,"Naval - Maintenance, Repair, and Overhaul",Medium,Medium,3,3,same,007-000103486
+Department of Defense,Enterprise Business Systems - Convergence,Moderately high,Moderately low,2,4,less risk,007-000103860
+Department of Education,Loan Servicing,Medium,Moderately high,3,2,more risk,018-000003134
+Department of Health and Human Services,Vaccine Tracking System,Moderately low,Moderately low,4,4,same,009-000001386
+Department of Health and Human Services,Federally Facilitated Exchange,Medium,Medium,3,3,same,009-000267389
+Department of Health and Human Services,Medicaid and Children's Health Insurance Program Business Information and Solutions,Moderately low,Medium,4,3,more risk,009-000316503
+Department of Health and Human Services,Quality Improvement Organizations Information Systems,Moderately low,Low,4,5,less risk,009-000348476
+Department of Health and Human Services,Quality Payment Program,Moderately low,Moderately low,4,4,same,009-000380398
+Department of Health and Human Services,Unaccompanied Children,Moderately high,Moderately high,2,2,same,009-000439257
+Department of Health and Human Services,Modernization Health IT System & Support,Moderately low,Medium,4,3,more risk,009-000452168
+Department of Health and Human Services,End Stage Renal Disease Quality Reporting System,Moderately low,Medium,4,3,more risk,009-000457783
+Department of Health and Human Services,Hospital Quality Reporting 2.0,Moderately low,Moderately high,4,2,more risk,009-000462734
+Department of Homeland Security,Federal Emergency Management Agency Financial Systems Modernization,Medium,Moderately high,3,2,more risk,024-000007103
+Department of Homeland Security,Integrated Surveillance Towers,Medium,Medium,3,3,same,024-000005289
+Department of Homeland Security,CheckPoint Property Screening System,Moderately low,Medium,4,3,more risk,024-000005713
+Department of Homeland Security,Cyber Analytic and Data System,Medium,Medium,3,3,same,024-000009635
+Department of State,Consular Systems Modernization,Medium,Medium,3,3,same,014-000000032
+Department of Transportation,Terminal Flight Data Manager,Moderately high,Moderately high,2,2,same,021-078461582
+Department of Transportation,Wide Area Augmentation System,Moderately low,Medium,4,3,more risk,021-089571105
+Department of Transportation,Next Generation Air/Ground Communications,Moderately low,Moderately low,4,4,same,021-097274776
+Department of Transportation,Standard Terminal Automation Replacement System,Medium,Moderately high,3,2,more risk,021-129509293
+Department of Transportation,Automatic Dependent Surveillance-Broadcast,Moderately low,High,4,1,more risk,021-142305975
+Department of Transportation,En Route Automation Modernization Enhancement and Sustainment,Medium,Medium,3,3,same,021-514765477
+Department of Transportation,Airport Surface Detection Equipment,Moderately low,Moderately high,4,2,more risk,021-860081937
+Department of Transportation,Enterprise Information Display System,Moderately low,High,4,1,more risk,021-996986518
+Department of the Treasury,Tax Account Management,Low,Medium,5,3,more risk,015-000200465
+Department of the Treasury,Case Management,Moderately low,High,4,1,more risk,015-000200466
+Department of the Treasury,Digital Services,Moderately low,Moderately low,4,4,same,015-000200469
+Department of the Treasury,Filing and Intake,Moderately low,Medium,4,3,more risk,015-000200470
+Department of Veterans Affairs,Health Management Platform,Moderately low,High,4,1,more risk,029-555555302
+Department of Veterans Affairs,Benefits Appeals,Low,Medium,5,3,more risk,029-666666400
+Department of Veterans Affairs,Benefits Payment,Low,Moderately high,5,2,more risk,029-666666401
+Department of Veterans Affairs,Veterans Benefits Management,Low,Medium,5,3,more risk,029-666666402
+Department of Veterans Affairs,Customer Relationship Management,Moderately low,Medium,4,3,more risk,029-666666404
+Department of Veterans Affairs,Enterprise Data Services,Low,Medium,5,3,more risk,029-888888601
+General Services Administration,Login.gov,Medium,High,3,1,more risk,023-000000059
+Social Security Administration,Benefits Modernization,Medium,Medium,3,3,same,

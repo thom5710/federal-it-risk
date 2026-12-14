@@ -1,0 +1,8 @@
+# DuckDB is a single local file: no server, no login. Anyone who clones the repo can build it.
+federal_it_risk:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/federal_it_risk.duckdb
+      threads: 4

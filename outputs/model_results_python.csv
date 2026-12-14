@@ -1,0 +1,3 @@
+,n,or_rated_low,ci_lo,ci_hi,p_rated_low,or_rated_low_unadjusted,p_unadjusted,score_or,score_p,auc_rating,auc_full
+y_cost10,1450.0,0.571,0.342,0.955,0.033,1.134,0.676,0.681,0.038,0.515,0.801
+y_sched10,1450.0,0.575,0.29,1.142,0.114,1.188,0.605,0.984,0.94,0.52,0.859

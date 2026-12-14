@@ -1,0 +1,13 @@
+file,feed,rows,columns,bytes,sha256,source,pulled_utc
+itdb_budget_account_summary_20261214.csv,budget_account_summary,6531,7,717110,624ec65c626b9a683823c7be0a182fa18647be67fe3b0b9cbe09c19d1c50722f,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_cio_evaluation_history_20261214.csv,cio_evaluation_history,11359,10,5562025,96f09b8cb7cc62827c61f53473dd821391446506f7fec6ea2e9a49aaebef86d0,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_contracts_report_20261214.csv,contracts_report,27991,7,3710261,77e69035a4791b7a9fe3cdc18e9fadb26220df4d89fb9339c1a3eef32a726749,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_it_portfolio_20261214.csv,it_portfolio,6716,31,6004368,185ec2e15aae07e490cd578633d99d6b6fc5f9e0f510b73169b8350d5e83e342,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_it_portfolio_cost_pools_20261214.csv,it_portfolio_cost_pools,326834,12,55394550,446d2a024f13b4b5efb0a9a796965a885b10942350e77969198ae806dd638fa7,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_it_portfolio_cost_pools_it_towers_20261214.csv,it_portfolio_cost_pools_it_towers,654508,12,110198104,6a07afe36af27e3eb16a8d5e2f6d1b2084f76f37359a6398f2941bfb78b67e0a,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_it_portfolio_funding_sources_20261214.csv,it_portfolio_funding_sources,313298,15,64528044,ddcefcb3ed4482c6e3c2d976d388d48803540c8e4f01122e4bc96d761661e793,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_it_portfolio_it_towers_20261214.csv,it_portfolio_it_towers,327674,12,54803684,051448a6fc742428a4ce8efe83bf2c2111a427e8a4b4f12d78fabd90bb1ac325,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_op_analysis_20261214.csv,op_analysis,2228,9,1616426,329bf9660dd56de0b7e7b9baac6a49b00e22fbaf8a7955fc16d2c881e68118b2,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_performance_20261214.csv,performance,5066,18,1736925,b43de3d1ab37d0f149c95b09712d134893ae839826f3c6c697578df436f5d477,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_performance_actual_20261214.csv,performance_actual,70664,17,23950796,3a1d279b7ecf4ecedc5cc6be2590500531ac2d3a2ee896968f0467e0afb898d7,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14
+itdb_projects_20261214.csv,projects,5747,32,2836464,35493401a2cd1924db7acdcdb520339abb054303607a055e21ce121b5c747d39,"https://itdashboard.gov/data-feeds (agency=000 Government-wide, CSV)",2026-12-14

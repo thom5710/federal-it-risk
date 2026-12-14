@@ -1,0 +1,10 @@
+data/raw/
+data/interim/
+*.duckdb
+*.duckdb.wal
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+dbt/target/
+dbt/logs/
+.Rhistory

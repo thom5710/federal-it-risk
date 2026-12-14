@@ -1,0 +1,22 @@
+version: 2
+models:
+  - name: stg_cio_ratings
+    columns:
+      - name: cio_score
+        tests: [not_null, {accepted_values: {values: [1,2,3,4,5], quote: false}}]
+      - name: investment_uii
+        tests: [not_null]
+  - name: stg_projects
+    columns:
+      - name: investment_uii
+        tests: [not_null]
+  - name: fct_project_outcome
+    columns:
+      - name: cio_score_at_start
+        tests: [not_null]
+      - name: project_id
+        tests: [not_null]
+  - name: dim_investment
+    columns:
+      - name: investment_uii
+        tests: [unique, not_null]
