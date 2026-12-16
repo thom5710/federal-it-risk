@@ -48,7 +48,7 @@ The R script needs `duckdb`, `DBI`, `sandwich` and `lmtest` from CRAN.
 
 ## Limitations and next steps
 
-- The Projects feed is a snapshot of each project now, not a history, so I can't watch variance build quarter by quarter. Using the rating at the project's start date is how I work around that.
+- The Projects feed only shows each project as it stands today, so I can't watch variance build quarter by quarter. Using the rating at the project's start date is how I work around that.
 - Variance is self-reported and probably understated, given how many projects show 0% schedule variance. GAO's assessment is the only independent check, and it covers 53 investments.
 - The rating history has gaps. DoD and DOT investments each have only one rating in the feed, from late 2025, so most of their projects fall out of the model. Next I'd try to recover older ratings from Internet Archive snapshots of the dashboard.
 - Very few projects started under a high-risk rating (32 rated 1 or 2), so I grouped them with medium.
