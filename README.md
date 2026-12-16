@@ -1,5 +1,7 @@
 # Do federal CIO risk ratings predict IT project overruns?
 
+![Federal IT risk ratings barely predict which projects go over budget](outputs/figures/headline_card.png)
+
 ## The question
 
 Every major federal IT investment has a risk rating from its agency CIO, on a scale from 1 (high risk) to 5 (low risk), and it's published on the IT Dashboard. I wanted to know if those ratings mean anything. If a project starts while its investment is rated low risk, is it actually less likely to go over budget or finish late?
